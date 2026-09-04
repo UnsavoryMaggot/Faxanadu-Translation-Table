@@ -1,0 +1,379 @@
+# msg	page	text
+1	0	Je suis $.
+1	1	J'ai fait un long et périlleux voyage.
+1	2	Je viens de rentrer dans ma ville natale.
+1	3	On m'accueille par des portes closes,
+1	4	nulle trace d'habitants,
+1	5	et des remparts lourdement abîmés.
+1	6	Que s'est-il donc passé?
+1	7	En longeant le rempart, j'ai fini par entrer...
+2	0	$, je te confère le titre de "#".
+2	1	Fais honneur à ce titre.
+3	0	Tu n'as pas assez d'argent.
+4	0	$, merci d'être venu. Un malheur nous frappe.
+4	1	L'eau de la fontaine des elfes,
+4	2	source de notre vie, ne coule plus
+4	3	et nos puits commencent à tarir.
+4	4	Beaucoup sont partis, aucun n'est revenu.
+4	5	Nous te donnons 1500 ducats.
+4	6	Prépare ton voyage avec cet argent.
+4	7	Le voyage sera dangereux,
+4	8	mais tiens bon, tu es notre dernier espoir!
+5	0	$, il te faut la paix de l'âme.
+5	1	Je vais t'enseigner une prière.
+6	0	Tu ne peux rien porter de plus.
+7	0	Bravo d'être venu jusqu'ici. Voici la Source de l'Arbre.
+7	1	Il me faut un Elixir pour la raviver.
+7	2	Vas-tu me donner le tien?
+8	0	Couvert d'Huile, je me sens invincible.
+9	0	Avec les Gants, je me sens puissant.
+10	0	Malgré le mur bâti pour barrer la route
+10	1	vers la ville voisine,
+10	2	les nains affluent toujours.
+11	0	La météorite serait conservée
+11	1	dans la Tour de Peine.
+11	2	La tour est au-dessus de l'église. Prudence.
+12	0	Blessé? Notre médecin est très habile.
+13	0	Tant qu'il restera des nains fous,
+13	1	la météorite menacera les elfes.
+13	2	Ouvre la porte avec cette clé.
+13	3	et prends la route de Conflate.
+13	4	Bats-toi pour les elfes.
+14	0	Crois en ta force. Tu es le guerrier élu,
+14	1	le héros né pour sauver ce monde.
+15	0	Reviens avec le remède.
+16	0	J'aimerais acheter. J'aimerais vendre.
+17	0	Daybreak est une ville frontière.
+18	0	Tu n'as rien que je puisse acheter.
+19	0	Que veux-tu vendre?
+20	0	Qu'est-ce que tu veux?
+21	0	As-tu trouvé la Baguette Magique?
+22	0	As-tu une arme pour te défendre?
+23	0	Sais-tu? Il existe une Baguette Magique
+23	1	qui accroît la force de ta magie.
+24	0	As-tu écouté la prière du prêtre?
+24	1	Ces mots te ramèneront
+24	2	en ce monde. Retiens-les bien.
+25	0	As-tu l'Armure de Combat?
+26	0	Il te faut un anneau pour la porte?
+27	0	Ne force pas trop.
+28	0	La viande séchée refait des forces.
+28	1	150 ducats, ça te va?
+29	0	La viande séchée refait des forces.
+29	1	180 ducats, ça te va?
+30	0	La viande séchée refait des forces.
+30	1	250 ducats, ça te va?
+31	0	La viande séchée refait des forces.
+31	1	350 ducats, ça te va?
+32	0	La viande séchée refait des forces.
+32	1	500 ducats, ça te va?
+33	0	La viande séchée refait des forces.
+33	1	50 ducats, ça te va?
+34	0	La viande séchée refait des forces.
+34	1	800 ducats, ça te va?
+35	0	Les nains occupent des maisons vides
+35	1	dans les terres. Reste sur tes gardes.
+36	0	Envole-toi vers le ciel. Voici la Source du Ciel.
+37	0	Pour 200 ducats, je t'initie à la magie.
+38	0	Pour 3000 ducats, je t'enseigne le sort Feu.
+39	0	Le Château Fraternel se trouve
+39	1	bien sous la ville de Dartmoor.
+40	0	Prends la clé du prêtre de la Tour Forteresse
+40	1	et cherche la Source de la Terre.
+41	0	Va et fais de ton mieux.
+42	0	Va tout droit
+42	1	et tu atteindras Apolune.
+43	0	Bonne chance.
+44	0	Bonjour $! Sa Majesté t'attend.
+45	0	Ho ho ho. Je vais t'expliquer pour l'eau...
+45	1	...............
+45	2	...Oups! Je dormais... Les sources ont tari
+45	3	car du poison fut mêlé à l'eau.
+45	4	Le poison a presque disparu.
+45	5	Il est temps de raviver la source.
+45	6	Regarde..... ...............
+45	7	..Etrange...
+45	8	Oh la!
+46	0	Le prêtre a quelque chose pour toi.
+47	0	Je ne peux te laisser passer.
+48	0	J'ai bu la Potion Rouge.
+49	0	J'ai bu l'Elixir.
+50	0	Je vais prendre un verre... Oh, trop tôt.
+51	0	J'ai chaussé les Bottes Ailées.
+52	0	J'ai les Bottes Ailées.
+53	0	J'ai la Pioche.
+54	0	J'ai la Potion Rouge.
+55	0	J'ai l'Elixir.
+56	0	J'ai le Sablier.
+57	0	J'ai l'Armure de Combat.
+58	0	J'ai le Casque de Combat.
+59	0	J'ai l'Onyx Noir.
+60	0	Le roi Grieve m'a donné le Tueur de Dragon.
+61	0	J'ai la Baguette Magique.
+62	0	J'ai le Pendentif.
+63	0	J'ai ouvert la porte.
+64	0	Il y aurait une église secrète
+64	1	dans la Tour Forteresse.
+64	2	On y apprend des choses,
+64	3	et on y trouve des clés.
+65	0	La porte de la capitale, en bas,
+65	1	serait ouverte. Va voir.
+66	0	Je sais que tu viens d'arriver,
+66	1	mais va voir le roi sans tarder.
+67	0	Je protège le prêtre.
+67	1	C'est un homme très important.
+68	0	Je me suis perdu.
+69	0	Je me suis perdu.
+69	1	Mes sorts Healmore et Return sont sans effet.
+70	0	J'ai frappé de toutes mes forces.
+71	0	J'ai pris la potion, elle était empoisonnée!
+72	0	J'allais souvent chez les nains
+72	1	quand on commerçait encore.
+73	0	Je prierai pour toi.
+74	0	Voici l'Anneau de Rubis. Tu l'as bien mérité.
+74	1	Pousse le rocher sur la fontaine.
+75	0	On parle d'un objet nommé Sablier
+75	1	qui arrête le temps
+75	2	mais te laisse bouger.
+75	3	Il use ton énergie, prends garde.
+76	0	J'ai retourné le Sablier.
+77	0	Si tu vois le roi, emporte ceci.
+77	1	Cet anneau prouve ton identité.
+77	2	Ne le perds pas.
+78	0	Si tu poussais le rocher de la fontaine
+78	1	la route de Mascon s'ouvrirait. Mais...
+78	2	Sans l'Anneau de Rubis, tu ne peux rien.
+78	3	Le dieu de la Source de la Terre l'a. Demande-lui.
+79	0	Continue,
+79	1	tu atteindras la Tour de Brume.
+79	2	Quand tu auras vaincu le nain qui y vit
+79	3	et pris la météorite, reviens me voir.
+80	0	S'il te faut une autre clé Joker, reviens.
+81	0	Le prêtre te donnera l'Anneau du Démon.
+82	0	C'est ta première visite ici?
+82	1	Moi aussi, c'est ma première fois.
+83	0	Tout dépend du coeur du mage,
+83	1	magie de justice ou de ruine.
+84	0	Il est risqué de sortir
+84	1	sans Bouclier Magique.
+85	0	Je donne des clés aux voyageurs.
+85	1	Tu as déjà la clé As.
+86	0	La Tour de Peine est encore loin.
+86	1	Prépare-toi bien avant de partir.
+87	0	Il me faut une clé.
+88	0	Le Tueur de Dragon serait
+88	1	aux mains du roi des nains.
+89	0	La météorite se dissout dans l'eau
+89	1	et crée un poison funeste.
+89	2	Tout a commencé quand les nains
+89	3	l'ont portée dans l'Arbre-Monde.
+90	0	Cela coûte 1000 ducats.
+91	0	Cela coûte 1800 ducats.
+92	0	Cela coûte 250 ducats.
+93	0	Cela coûte 2500 ducats.
+94	0	Cela coûte 3000 ducats.
+95	0	Cela coûte 500 ducats.
+96	0	Eh bien! A quand ton dernier bain?
+97	0	Ecoute bien ce que les gens disent.
+97	1	Errer sans savoir ne fait qu'agacer.
+98	0	Mon métier?
+98	1	Ginji, le fameux voleur à la tire!
+99	0	Ils sont cruels aujourd'hui,
+99	1	mais jadis les nains forgeaient
+99	2	de vraies merveilles.
+100	0	La magie offensive ne peut rien
+100	1	contre le Pape des nains.
+101	0	La magie offensive est utile,
+101	1	mais use beaucoup d'énergie.
+102	0	Oh! Cela fait longtemps!
+102	1	Au sommet de la tour des piliers
+102	2	tu trouveras la Baguette Magique.
+103	0	Quand la fontaine coulera,
+103	1	la ville aura de l'eau.
+104	0	Une fois l'armure et le casque trouvés,
+104	1	va voir le prêtre.
+105	0	Ouvre la cabane sous la ville avec cette clé.
+105	1	Tu y verras la Source de la Terre.
+106	0	Surveille ta magie restante.
+107	0	Tue le Pape avec le Tueur de Dragon.
+108	0	Fouille le château. Il s'y trouve une église.
+109	0	Vois le prêtre du Château Fraternel.
+110	0	Ce n'était donc qu'une rumeur?
+110	1	J'en suis désolé.
+110	2	J'ai saisi une armure là-bas
+110	3	à un client qui n'a pas payé.
+110	4	Prends-la si tu veux.
+111	0	Tu es donc le fameux $.
+111	1	Beau garçon, comme on le dit.
+112	0	Chaque sort a son pouvoir.
+113	0	Merci beaucoup.
+114	0	Grâce aux portes posées
+114	1	tout autour de la ville
+114	2	nous avons pu la défendre.
+115	0	Grâce à toi, la source revient à la normale.
+115	1	Il reste deux sources. Hâte-toi.
+116	0	Ce pendentif était notre trésor,
+116	1	mais il vaut mieux que tu l'aies.
+117	0	Quel malheur, mais ne perds pas courage.
+117	1	Souviens-toi de ta prière.
+118	0	Les Gants ont perdu leur force.
+119	0	Le Sablier use ton énergie,
+119	1	prends garde en l'utilisant.
+120	0	L'Huile a séché.
+121	0	La Tour du Tronc grouille de nains.
+121	1	Va à droite de la ville, tout droit.
+122	0	Les Bottes Ailées sont usées.
+123	0	Les nains sont entrés en ville.
+123	1	Est-ce la fin?
+124	0	Les nains vénèrent
+124	1	un éclat de la météorite.
+124	2	Il doit avoir un pouvoir étrange.
+125	0	Les nains de la tour ont les Bottes Ailées.
+125	1	Prends-les, puis cherche la Source du Ciel.
+126	0	Les nains attaquent les elfes
+126	1	et volent or et bijoux.
+127	0	Les nains ont salué la météorite
+127	1	comme messagère de Dieu. Pourtant,
+127	2	elle devient un poison terrible
+127	3	au simple contact de l'eau.
+127	4	Nul doute que le corps se déforme
+127	5	rien qu'à la toucher.
+127	6	Ainsi les nains ont changé
+127	7	et perdu la raison.
+128	0	Le dernier grain du Sablier est tombé.
+129	0	Le dernier puits aussi... Tout est perdu.
+130	0	L'armure et le casque légendaires
+130	1	sont au Royaume des Branches.
+131	0	La météorite de la Tour de Peine
+131	1	est dans la Tour de Brume.
+131	2	On parle de toi
+131	3	même chez les nains.
+132	0	Le monstre vaincu était en fait
+132	1	le roi Grieve, défiguré,
+132	2	roi des nains. Le Pape des nains
+132	3	l'avait ainsi transformé. Mais
+132	4	il cacha l'épée en son corps
+132	5	loin du Pape. $, use de cette épée
+132	6	pour tuer le Pape caché
+132	7	dans la forteresse. La porte
+132	8	s'ouvrira.
+133	0	La ville suivante est Forepaw.
+134	0	Le prêtre de Conflate a l'Anneau de Saphir.
+135	0	Bien des anneaux ont des pouvoirs.
+135	1	Cherche-les un à un.
+136	0	Une école de magie est hors la ville.
+137	0	Forepaw a une fontaine.
+138	0	Une source est en la Tour Forteresse.
+138	1	La fontaine sèche et l'entrée
+138	2	sont au-dessus d'ici. Prudence.
+139	0	Une boutique est hors la ville.
+139	1	Mal située, mais utile.
+139	2	Sauras-tu la voir? Regarde en haut.
+140	0	La marque "As" est sur la serrure!
+141	0	La marque "Valet" est sur la serrure!
+142	0	La marque "Joker" est sur la serrure!
+143	0	La marque "Roi" est sur la serrure!
+144	0	La marque "Dame" est sur la serrure!
+145	0	Une pioche est dans la tour.
+145	1	Vaincs les nains pour l'avoir.
+146	0	Le chaos régna dans l'Arbre-Monde
+146	1	après la chute d'une météorite.
+146	2	Quand tout se calmait,
+146	3	les nains du Tertre Infernal ont envahi
+146	4	le monde des elfes. Nul ne sait pourquoi.
+147	0	Le château de Dartmoor serait un dédale.
+148	0	Voici la ville de Forepaw.
+149	0	Voici Eolis, capitale des elfes,
+149	1	au pied de l'Arbre-Monde.
+149	2	Va voir le roi
+149	3	après avoir écouté le prêtre.
+150	0	Voici Conflate, ville de commerce.
+151	0	La brume couvre la ville
+151	1	car la météorite est tombée ici.
+151	2	Des lieux brûlent encore.
+152	0	La ville prospérait
+152	1	quand on commerçait avec les nains.
+153	0	Visite les églises sur ta route.
+153	1	Tu auras un titre selon ton mérite.
+154	0	Prends garde aux fioles de poison.
+154	1	Elles vident ton énergie.
+155	0	Trois sources emplissent la fontaine.
+155	1	Trouve-les et ravive-les
+155	2	pour rendre l'eau à la fontaine!
+156	0	L'eau est revenue à la fontaine.
+156	1	C'est grâce à toi, $.
+157	0	Quelle joie de te voir sain et sauf!
+157	1	Il faudra du temps, mais elfes et nains
+157	2	s'entraideront et ramèneront la paix
+157	3	en ce monde, comme avant.
+157	4	Tu repars donc pour un long voyage.
+157	5	Quel infatigable!
+158	0	Tu n'as plus rien à faire ici.
+158	1	Nous attendons de bonnes nouvelles.
+159	0	Bienvenue en ma boutique! Qu'est-ce qu'il te faut?
+160	0	Bienvenue à Apolune.
+161	0	Bienvenue à Victim!
+161	1	Pour moi, nulle issue.
+162	0	Bienvenue. Boutique de clés. Qu'est-ce qu'il te faut?
+163	0	Salut $! Merci du fond du coeur d'être venu.
+163	1	Je ravive la source sur-le-champ.
+164	0	As-tu trouvé le Pendentif?
+164	1	Il accroît ta force d'attaque.
+165	0	Quel grand bouclier. Et si beau.
+166	0	Que fais-tu en un tel lieu?
+166	1	Voici Mascon, ville de brume.
+167	0	Pour l'ultime combat contre les nains,
+167	1	ne compte pas que sur ta magie.
+167	2	Casque et Armure de Combat ne vont
+167	3	qu'avec le Tueur de Dragon.
+167	4	L'épée ne dormira pas
+167	5	avant la vraie paix.
+167	6	Cet anneau ouvre Dartmoor. Il est tien.
+168	0	Quand l'eau reviendra,
+168	1	va à Mascon,
+168	2	trouve le poison caché des nains.
+168	3	Sinon les elfes périront.
+169	0	Pousse le rocher de la fontaine,
+169	1	la route de Mascon s'ouvrira. Mais
+169	2	il te faut l'Anneau de Rubis.
+170	0	A ton contact,
+170	1	la météorite deviendra l'Onyx Noir
+170	2	aux pouvoirs cachés.
+171	0	Une leçon d'épée pour 200 ducats?
+172	0	Veux-tu te faire soigner?
+173	0	La Tour de Peine est proche.
+174	0	Il te faut les Bottes Ailées
+174	1	pour gagner Victim, ville de brume.
+174	2	Cherche-les en la Tour de Peine.
+175	0	Tu portes huit objets. Chacun peut servir.
+175	1	Choisis-les avec soin.
+176	0	Une pioche briserait ce mur.
+176	1	Sans elle, tu ne peux rien.
+177	0	Tu es le héros dont tous parlent!
+177	1	Ton autographe? Hein? Tu es pressé?
+177	2	Reviens plus tard. Je suis Moto.
+177	3	Ne m'oublie pas, surtout pas.
+178	0	Trouve l'Armure de Combat.
+179	0	Il te faut l'Anneau du Démon
+179	1	pour entrer au fort de Zenith.
+180	0	On parle souvent de la Source du Ciel.
+180	1	Descends, le ciel s'ouvre en un lieu.
+180	2	La source serait là-haut.
+180	3	Mais sans Bottes Ailées...
+181	0	Prends un bouclier.
+181	1	Il pare les traits des nains.
+182	0	Ne te surmène pas.
+183	0	Ne compte pas sur la magie
+183	1	au combat final contre les nains.
+184	0	Ne compte pas que sur la magie.
+185	0	Tu auras des amis même à Dartmoor,
+185	1	qu'on nomme le Tertre Infernal.
+# lines present only in the v1.05 build
+x	-	Qu'est-ce que tu veux?
+x	-	Autre chose?
+x	-	Merci beaucoup, reviens quand tu veux.
+x	-	Tu n'as aucune clé que je puisse racheter.
+x	-	Veux-tu l'entendre de nouveau?
+x	-	La clé ne semble pas convenir.
+x	-	Cherche des Bottes Ailées.
+x	-	Ne compte pas que sur la magie au dernier combat.

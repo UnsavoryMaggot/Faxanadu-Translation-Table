@@ -27,3 +27,11 @@ table, so French written against it starts sentences with unaccented `E`,
 `A` and `C`, and does without those two marks.
 
 Verified rendering in a dialogue box on the v1.05 NES build.
+
+## Script and patches
+
+`script/fr.tsv`, `script/qc.tsv`: France French and Standard Canadian French,
+one row per page. They differ in wording on a few lines only.
+
+`patches/`: lite, over v1.05+ or v1.09+ NES. Translation and the ten glyphs
+only. Checked in-game on v1.05; v1.09 by round trip.

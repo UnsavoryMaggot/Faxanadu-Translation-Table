@@ -1,6 +1,8 @@
 # Faxanadu French accent glyphs - editable source
 # Format: <char> <slot> <base> <description>, then 8 lines of 8 chars ('#' on, '.' off).
-# Rebuild with: python3 tools/build_accents.py <rom.nes> <out.nes>
+# Each glyph is 8 bytes, one per row top to bottom; bit 7 is the leftmost pixel.
+# Write it at body 0x034000 + slot*32 (add 0x10 for the iNES header) and leave
+# the other 24 bytes of that 32-byte cell zero.
 
 é C5 e  # e acute
 .....#..
